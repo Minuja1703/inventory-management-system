@@ -1,0 +1,62 @@
+[
+  {
+    "productId": 1,
+    "productName": "Veg Rolls",
+    "description": "Preferred by Both Vegetarains and Non Vegetarians",
+    "stock": true
+  },
+  {
+    "productId": 2,
+    "productName": "Chicken manchuria",
+    "description": "Preferred by Non Vegetarians",
+    "stock": true
+  },
+  {
+    "productId": 4,
+    "productName": "Paneer Pakora",
+    "description": "Crispy vegetarian snack",
+    "stock": true
+  },
+  {
+    "productId": 5,
+    "productName": "Egg Fried Rice",
+    "description": "Popular street-style rice dish",
+    "stock": true
+  },
+  {
+    "productId": 6,
+    "productName": "Veg Momos",
+    "description": "Steamed dumplings with vegetable filling",
+    "stock": false
+  },
+  {
+    "productId": 7,
+    "productName": "Chicken Wings",
+    "description": "Spicy and crispy appetizer",
+    "stock": true
+  },
+  {
+    "productId": 8,
+    "productName": "Gobi Manchurian",
+    "description": "Indo-Chinese vegetarian favorite",
+    "stock": true
+  },
+  {
+    "productId": 9,
+    "productName": "Fish Fry",
+    "description": "Shallow fried spicy fish",
+    "stock": false
+  },
+  {
+    "productId": 10,
+    "productName": "Veg Sandwich",
+    "description": "Quick and light snack",
+    "stock": true
+  },
+  {
+    "productId": 11,
+    "productName": "Veg Puff",
+    "description": "Baked snack with vegetable filling",
+    "stock": true
+  }
+]
